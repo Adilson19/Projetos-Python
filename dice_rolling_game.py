@@ -7,7 +7,7 @@ while True:
         die2 = random.randint(1, 6)
         print(f'({die1}, {die2})')
     elif choice == 'n':
-        print('Thanks for laying')
+        print('Thanks for playing!')
         break
     else:
         print('Invalid choice')
